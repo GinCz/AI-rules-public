@@ -1,7 +1,12 @@
-# 🤖 Master AI Rules & Sandboxing Manifest (RULES)
+# 🤖 Master AI Rules & Sandboxing Manifest (AI-rules-public)
 
 > **Single Source of Truth for Universal AI Rules, Token Economy, and Environment Profiles**  
-> *Repository:* [GinCz/RULES ↗](https://github.com/GinCz/RULES) | *Author:* [Vladimir Bulantsev (@GinCz)](https://github.com/GinCz) | *Version:* v2026-11
+> *Repository:* [GinCz/AI-rules-public](https://github.com/GinCz/AI-rules-public) | *Author:* [Vladimir Bulantsev (@GinCz)](https://github.com/GinCz) | *Version:* v2026-11
+
+[![GitHub Stars](https://img.shields.io/github/stars/GinCz/AI-rules-public?style=social)](https://github.com/GinCz/AI-rules-public)
+[![Maintained](https://img.shields.io/badge/Maintained-Yes-success.svg)](https://github.com/GinCz/AI-rules-public)
+[![AI Framework](https://img.shields.io/badge/Framework-AI--public-informational.svg)](https://github.com/GinCz/AI-public)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/GinCz/AI-rules-public)
 
 ---
 
@@ -59,7 +64,7 @@ RULES/
 
 ## 🏷️ Keywords, Topics & Search Metadata
 
-           
+`#ai-rules` `#agentic-ai` `#token-economy` `#llm-governance` `#prompt-engineering` `#antigravity` `#claude` `#chatgpt` `#codex` `#cursor-ai` `#github-copilot` `#devops` `#zero-waste` `#system-architecture`
 
 <br/>
 

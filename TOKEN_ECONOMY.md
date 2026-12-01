@@ -2,7 +2,7 @@
 
 > **Production engineering rules and heuristics to achieve 90%+ context window optimization across autonomous coding agents.**
 > 
-> *Repository:* [GitHub: AI/rules ↗](https://github.com/GinCz/AI/tree/main/rules) | *Author:* [Vladimir Bulantsev (GinCz) ↗](https://github.com/GinCz)
+> *Repository:* [GitHub: AI/rules ↗](https://github.com/GinCz/AI-public/tree/main/rules) | *Author:* [Vladimir Bulantsev (GinCz) ↗](https://github.com/GinCz)
 
 ---
 

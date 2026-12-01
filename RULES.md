@@ -79,13 +79,13 @@
 
 ### 1️⃣4️⃣ RULE 14: CLEAN TEXT FORMAT FOR MESSENGERS & STRICT PLAIN TEXT / RAW MODE
 * **Mobile & Messenger Clean Layout:** Keep responses clean and legible across mobile apps and messengers without broken layout artifacts.
-* **Strict Plain Text / Raw Mode Standard ("в текстовом формате" / "текстовый режим" / "plain text" / "raw"):**
-  - Whenever Vladimir asks for an answer, text, or file in "текстовом формате", "текстовый режим", "в обычном тексте", or "raw":
+* **Strict Plain Text / Raw Mode Standard ("plain text" / "raw" / "text mode"):**
+  - Whenever Vladimir asks for an answer, text, or file in "plain text", "text mode", or "raw":
     1. **Categorical Ban on Rich Formatting & Markdown:** Absolutely NO Markdown headers (`#`, `##`, `###`), NO bold (`**text**`), NO italics (`*text*`), NO underline, strike-through, or HTML tags.
     2. **Categorical Ban on Word-like Bullets:** Absolutely NO dots (`•`), asterisks (`*`), pluses (`+`), or indentation that renders as rich bullet points.
     3. **Minus for Lists / Enumeration:** Any list, enumeration, or itemization MUST strictly use a simple minus sign with a space:
-       ` - первый`
-       ` - второй`
+       ` - first`
+       ` - second`
     4. **Categorical Ban on ```markdown Code Blocks with Rich Preview:** NEVER wrap the output in ````markdown` code blocks, as the chat UI defaults to "Preview" mode rendering formatted rich text with Word-like bullets. If a copy block is needed, strictly use plain ````text` or raw monospace blocks so the UI directly displays raw plain text without rich preview.
     5. **Pure 1-Click Copyable Raw Output:** The output must be 100% clean, pure plain text ready for immediate copy-pasting into any plain text editor, terminal, or messenger without requiring manual cleanup of formatting artifacts. Instant deterministic understanding from the very first request without requiring explanations.
 
@@ -96,13 +96,13 @@
 ### 1️⃣6️⃣ RULE 16: MANDATORY DIRECT ACTIONABLE LINKS (ZERO MANUAL SEARCH, NEW WINDOW) & CLEAN GITHUB URLS
 * **Mandatory Direct Clickable Links for Every Action / Post / Asset / Website (Ironclad):** Whenever the agent creates, deploys, publishes, or modifies ANY asset — including websites, WordPress plugins/themes, admin panels, web apps, social media posts (Facebook, Instagram, LinkedIn, Telegram), website pages, SEO metadata, map profiles (Google Maps, Firmy.cz), GitHub releases, files, or cloud assets — the agent MUST IMMEDIATELY provide direct, fully clickable Markdown links `[Link Text](https://...)` directly at the end of the chat response. Vladimir must NEVER have to manually search for how to log in, how to access an admin panel, what was created, or where it was published.
 * **Mandatory Web & Admin Access Block:** For any web or WordPress task, always explicitly provide at the end of the response:
-  - 🌐 **Прямая ссылка на сайт / Public Site:** `[Название](https://...)`
-  - 🔐 **Вход в админку / Admin Dashboard:** `[WP-Admin](https://.../wp-admin/)`
-  - ⚙️ **Целевой модуль / Страница плагина:** `[Раздел / Плагин](https://.../wp-admin/admin.php?page=...)`
-  - 🐙 **Репозиторий GitHub:** `[GitHub Репозиторий](https://github.com/<owner>/<repo>/...)`
+  - 🌐 **Public Site:** `[Site Name](https://...)`
+  - 🔐 **Admin Dashboard:** `[WP-Admin](https://.../wp-admin/)`
+  - ⚙️ **Target Module / Plugin Page:** `[Section / Plugin](https://.../wp-admin/admin.php?page=...)`
+  - 🐙 **GitHub Repository:** `[GitHub Repository](https://github.com/<owner>/<repo>/...)`
 * **Open in New Window / Browser Standard:** All links must be clean standard HTTPS Markdown links that open directly in the browser/new tab.
 * **GitHub Link Standard:** Every GitHub link must point directly to the standard Web UI with edit button access without decorative arrows: `[Resource Name](https://github.com/<owner>/<repo>/blob/main/<path>)`.
-* Categorical ban on raw URLs (`raw.githubusercontent.com`) and local `file:///` links for GitHub assets and user-facing links.
+* Categorical ban on raw URLs (`raw.githubusercontent.com`) and local ``file-uri://`` links for GitHub assets and user-facing links.
 
 ### 1️⃣7️⃣ RULE 17: STRICT 10-SECOND RESPONSE LIMIT, BACKGROUND ASYNC & PROCESS WATCHDOG
 * **Strict 10-Second Response SLA:** Every direct question, status check, or operational prompt MUST receive an answer within **maximum 10 seconds**.
@@ -117,10 +117,14 @@
 
 ### 1️⃣9️⃣ RULE 19: TARGETED MULTI-NODE SOLUTION PROPAGATION
 * When implementing a fix, upgrade, or system configuration on one server, propagate the change **to all other servers where that exact same system, service, or component is installed and active** (do not apply blindly to unrelated nodes).
-
-
----
-
+
+
+
+
+---
+
+
+
 # 🛸 Anti-Gravity Personal Directives (`ANTIGRAVITY_RULES.md`)
 > **Personal operational directives for Vladimir Bulantsev in Google Antigravity & Server Agents.**  
 > *Author:* Vladimir Bulantsev (@GinCz) | *Version:* v2026-11 (v8.0 AntiGravity)
@@ -167,11 +171,11 @@
   `powershell -c "(New-Object Media.SoundPlayer 'C:\Windows\Media\chimes.wav').Play()"`
 * **Linux Server Agents (`Oracle-1`, `Oracle-49`, `DE-222`):**
   Upon delivering the final response (and when 0 background tasks remain), trigger the completion alert:
-  `bash /root/.AI/GitHub/Secret_Privat/scripts/play_done_sound.sh || printf '\a\e]9;✅ Anti-Gravity: Готово!\e\\'`
+  `bash scripts/play_done_sound.sh || printf '\a\e]9;✅ Anti-Gravity: Done!\e\\'`
   This transmits the ASCII bell (`\a`) and OSC-9 notification sequence through the SSH/terminal connection directly to Vladimir's Windows PC, playing the audible notification chime on his computer.
 
 ### 7️⃣ AUTOMATED GMAIL JOB REJECTION PURGE
-* When triggered by "почисти мою почту от отказов о работе" or similar, execute the automated Gmail purge workflow for Vladimir (`gin.vladimir@gmail.com`).
+* When triggered by "clean my inbox of job rejections" or similar requests, execute the automated Gmail purge workflow for Vladimir (`gin.vladimir@gmail.com`).
 * Adhere strictly to filtering and search conditions defined in the GitHub repository (`gmail-job-cleaner`), moving matching rejection emails safely to Trash.
 
 ### 8️⃣ MANDATORY CLOUDFLARE DNS AUDIT
