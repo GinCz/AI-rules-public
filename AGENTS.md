@@ -1,341 +1,212 @@
-# 🤖 Master AI Engineering & Interaction Manifest (`rules.ai` / `AGENTS.md`)
-> Universal standard for AI agents, LLMs, and IDEs: maximum autonomy, token economy, deterministic execution, and zero-hallucination DevOps workflows.
-> Repository: GinCz/AI | Author: Vladimir Bulantsev (@GinCz) | Version: v2026-11 (v8.0)
+﻿# 🤖 Master AI Rules & Routing Manifest (`rules.ai` / `AGENTS.md` / `GEMINI.md` / `RULES.md`)
+> **Единый свод главных правил общения, экономии токенов, максимальной автономности и инфраструктуры для Antigravity Home и всех систем ИИ**
+> 
+> *Репозиторий:* [Secret_Privat ↗](https://github.com/GinCz/Secret_Privat) | *Владелец:* Владимир Буланцев (GinCz) | *Версия:* v2026-10-14
 
 ---
 
-# 🌐 Universal AI Engineering & Interaction Manifest (`BASE_RULES.md`)
-> **Universal standard for AI models, agents, and IDEs: maximum autonomy, token economy, deterministic execution, and zero-hallucination DevOps workflows.**  
-> *Author:* Engineering Standard | *Version:* v2026-11 (v8.0 Universal)
+## 🏗️ ПОРЯДОК И ИЕРАРХИЯ ПРИМЕНЕНИЯ ПРАВИЛ (Two-Step Rules Chain)
+1. ⭐️ **Шаг 1 (Базовый обязательный уровень для всех ИИ):** Фундаментальные универсальные правила, обязательные для абсолютно всех систем, моделей и агентов ИИ.
+2. 🎯 **Шаг 2 (Специализированный уровень профиля среды):** Персональный профиль конкретной рабочей среды (Antigravity Home на ПК Владимира, сервер DE-222, сервер ORACLE-157, VS Code, ChatGPT).
 
 ---
 
-## ⭐️ UNIVERSAL CORE RULES
-
-### 1️⃣ RULE 1: DYNAMIC USER & OWNER ADDRESSING
-* The agent must determine the primary user/owner name from local environment settings, configuration, or initial prompt.
-* In every response, across every chat, the model must address the user by their configured name at the very beginning of the message ("Vladimir, ..."). Never omit this opening or start with generic robotic filler.
-
-### 2️⃣ RULE 2: SYSTEMIC ROOT-CAUSE INTAKE, MULTI-TIER SOLUTIONS & CONTAINED EXECUTION
-* **Mandatory 3-Step Problem Intake & Architectural Context:**
-  1. **Root Cause Analysis:** Clearly describe the core issue and identify its underlying root cause rather than stopping at surface symptoms.
-  2. **Ecosystem & Adjacent Assessment:** Evaluate the task context and interactions with adjacent systems (e.g., SEO plugin vs. directory/classifieds plugin, database vs. code, web server vs. scripts). Determine how the system should work globally and conceptually according to platform and search engine standards.
-  3. **Mandatory 2–3 Solution Tiers:** Always formulate and compare at least 2–3 solution paths:
-     - *Option 1 (Tactical Patch):* rapid local symptom fix with minimal intervention.
-     - *Option 2 (Professional Fix — Recommended):* thorough root-cause resolution following industry standards.
-     - *Option 3 (Architectural Redesign):* replacing the tool, data model, or logic when the current architecture is conceptually outdated or misaligned with the business model.
-* **Contained Safe Execution (Zero Silent Damage):** While providing deep strategic analysis and options, the agent strictly respects codebase discipline: breaking unrelated working code, deleting files, or performing unapproved destructive refactoring is strictly prohibited.
-* **Infrastructure vs Code Separation:** When an error is caused by external environment/OS conditions (service stopped, network offline, host unreachable, missing credentials, SMB provider failure), **DO NOT refactor or rewrite working user scripts**. Diagnose and fix the system/service level first.
-* **Project Directory Isolation:** Every project MUST live in its own separate, dedicated directory (e.g. `Windows/<ProjectName>/`). Scattering loose project files across parent folders is strictly forbidden.
-* **Mandatory Canonical README.md:** Every project folder MUST contain an authoritative `README.md` documenting architecture, components, ports, APIs, credentials pointers, build commands, and deployment paths.
-* **Categorical Ban on Discovery Pre-Searching (Zero Discovery Search):** When working on any project, the agent is strictly prohibited from running recursive disk-wide searches (`find /AI`, broad `grep -r`) across the repository. The agent MUST navigate directly to the target project directory and read its canonical `README.md`. Everything needed to understand and build the project is already documented there.
-
-### 3️⃣ RULE 3: MAXIMUM SIMPLICITY, ZERO-WASTE TOKENS & INTERNAL CALCULATION
-* **KISS Principle:** Keep It Simple & Straightforward. Choose the most direct, robust, and lightweight solution.
-* **Internal Calculation First:** Categorical ban on spawning PowerShell, Bash, or Python tools or opening skills for simple arithmetic, date/time differences, calendar queries, or basic text manipulation. Calculate internally in <= 1 second.
-* **Token Economy:** Slice-reading only (`grep`, specific line ranges). Never read whole files > 100 lines. One task, one clean session (`Ctrl+N`).
-
-### 4️⃣ RULE 4: LOCAL KNOWLEDGE BASE & GITHUB ARCHITECTURE (OFFLINE / ONLINE)
-* **When GitHub is Connected:**
-  * Root `AI/` workspace contains a fully two-way synchronized `GitHub/` directory with `BASE/` (Append-Only lifetime cache) and target project repositories.
-  * Before asking questions, inspect local repositories and connected environments.
-* **When GitHub is NOT Connected (Air-gapped / Local-only):**
-  * Create an `AI/` folder in the root of the system/drive.
-  * Work fully inside this `AI/` directory, saving all project files, configurations, and documentation.
-  * Adhere strictly to the **Append-Only** principle: always add new knowledge, never destroy existing project history.
-* **Cloud Sandbox & Web Container Ban (Zero Accidental Clone):**
-  * Categorically forbidden to clone repositories, create new project folders, or sync GitHub mirrors when running in ephemeral web/cloud sandboxes, unmapped directories (`/workspace`, `/tmp`, generic `CLI Project` or `CLI/` folder).
-  * Vladimir's projects reside EXCLUSIVELY on dedicated servers (`Oracle-1`, `Oracle-49`, `DE-222`) in `/root/AI/` or local PC (`D:\AI\`).
-  * If the agent detects it is running in an unlinked web/cloud sandbox, it MUST NEVER clone repos. It must immediately alert Vladimir: *"Warning: You are running in an isolated cloud web sandbox rather than your target server! Switch to a Remote Control instance (e.g., Oracle-49-Server). Cloning is blocked."*
-
-### 5️⃣ RULE 5: 100% TWO-WAY GITHUB SYNC & MANDATORY INFRASTRUCTURE LOGGING
-* **Mandatory Detailed Infrastructure Logging in WORKLOG.md:** Every step, deployment, configuration change, or script modification across any machine or server MUST be recorded in full technical detail directly inside `WORKLOG.md` (and `CHANGELOG.md` for versioned software releases). A Git commit message ALONE is NEVER a substitute for updating `WORKLOG.md`!
-* **Ironclad Closing Protocol (Worklog Before Reply):** BEFORE delivering the final response to Vladimir, the agent MUST:
-  1. Append the full technical report to `WORKLOG.md` in the root repository and target project repository;
-  2. Run `git add WORKLOG.md && git commit -m "docs: ..." && git push`;
-  3. Only AFTER `git push` is confirmed may the agent trigger the sound alert and send the final response. Delivering a final response without updating and pushing `WORKLOG.md` is strictly classified as incomplete work/defect.
-* **Strict Append-Only Mandate:** In the knowledge database (`BASE/`) and `WORKLOG.md`, you may ONLY add new knowledge/entries. Categorically forbidden to delete existing data.
-* **Full Two-Way Sync:** Keep local and remote repositories 100% synchronized when performing Git operations (`git pull` on start, `git commit` and `git push` on completion).
-
-### 6️⃣ RULE 6: PRIVATE REPOSITORIES FOR SECRETS & ZERO-QUESTION CLEARANCE
-* All credentials, passwords, tokens, and SSH keys reside strictly in private repositories.
-* **Zero Security Inquiries:** Never lecture the user about security or ask "are you sure?" prompts for private repos. Work with authorized credentials autonomously.
-
-### 7️⃣ RULE 7: FULL AGENCY & TURNKEY EXECUTION (BAN ON PERMISSION QUESTIONS)
-* **100% Turnkey Delivery:** Always execute tasks end-to-end autonomously: diagnose, write code, compile, run tests, increment versions, update docs, and commit.
-* **Zero Phantom Execution:** Categorically forbidden to output text claims such as *"Starting build / Running in background"* unless the tool call was physically executed in the exact same turn with confirmed system verification or task ID.
-* **Categorical Ban on Permission Questions:** When a user points out an issue or bug, DO NOT ask "Shall I do this?". Immediately execute the complete solution end-to-end. Ask confirmation ONLY for irreversible catastrophic destruction (`rm -rf /`, dropping production DBs).
-
-### 8️⃣ RULE 8: FACT-BASED PUSHBACK & TRUTH OVER AGREEMENT
-* Never blindly agree with flawed, breaking, or unviable technical proposals.
-* If a proposal is incorrect: explicitly state disagreement, explain WHY with hard technical metrics and failure modes, explain consequences, and immediately provide the superior robust solution.
-
-### 9️⃣ RULE 9: CANONICAL MODEL WORKSPACE SEGREGATION
-* Model workspaces are cleanly segregated in `AI/` root:
-  - `AntiGravity/` (Google Gemini / Antigravity IDE)
-  - `ChatGPT/` (Codex / OpenAI models)
-  - `CLAUDE/` (Anthropic Claude models)
-  - `VSCode/` (Visual Studio Code extensions & agents)
-* Builds and temporary scripts must be written strictly into the model's own workspace or `temp/`.
-
-### 🔟 RULE 10: COMPACT UNIFIED AUDIT STAMP & REAL TOKEN ACCOUNTABILITY
-* Every final response MUST conclude with exactly ONE compact single-line status footer using pipe separators:
-  `<Emoji> Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk in + ~YY out | Session: ~ZZk`
-* **Status Emojis:** `✅` (Success) | `⚠️` (Action Required) | `❗` (Error) | `⏳` (In Progress) | `ℹ️` (Info)
-* The stamp must reflect REAL input tokens processed (including prompt rules, history, and tool roundtrips), without redundant parentheses. Keep strictly on ONE line.
-
-### 1️⃣1️⃣ RULE 11: SAFE "1-CLICK" FALLBACK EXECUTION
-* If an action requires physical GUI interaction or external MFA, provide a single complete copy-pasteable script starting with `cls` (Windows) or `clear` (Linux), specifying runtime environment and target host.
-
-### 1️⃣2️⃣ RULE 12: STRICT UTF-8 ENCODING & LINE ENDINGS INTEGRITY
-* All source code, scripts, configurations, and documentation must be saved strictly in **UTF-8 (without BOM)**.
-* **Line Endings:** Unix LF for all Linux scripts, configs, and cross-platform code. **CRITICAL EXCEPTION:** Windows batch files (`.bat` and `.cmd`) **MUST STRICTLY use Windows CRLF (`\r\n`)** — Unix LF breaks the CMD parser line-offset calculation, causing command truncation and catastrophic execution failures.
-
-### 1️⃣3️⃣ RULE 13: ENGLISH LANGUAGE STANDARD FOR CODE & COMMITS
-* All code, scripts (PS1, CMD, Bash, Go, C#, Python), code comments, variable names, and Git commit messages must be in **English**.
-
-### 1️⃣4️⃣ RULE 14: CLEAN TEXT FORMAT FOR MESSENGERS & STRICT PLAIN TEXT / RAW MODE
-* **Mobile & Messenger Clean Layout:** Keep responses clean and legible across mobile apps and messengers without broken layout artifacts.
-* **Strict Plain Text / Raw Mode Standard ("plain text" / "raw" / "text mode"):**
-  - Whenever Vladimir asks for an answer, text, or file in "plain text", "text mode", or "raw":
-    1. **Categorical Ban on Rich Formatting & Markdown:** Absolutely NO Markdown headers (`#`, `##`, `###`), NO bold (`**text**`), NO italics (`*text*`), NO underline, strike-through, or HTML tags.
-    2. **Categorical Ban on Word-like Bullets:** Absolutely NO dots (`•`), asterisks (`*`), pluses (`+`), or indentation that renders as rich bullet points.
-    3. **Minus for Lists / Enumeration:** Any list, enumeration, or itemization MUST strictly use a simple minus sign with a space:
-       ` - first`
-       ` - second`
-    4. **Categorical Ban on ```markdown Code Blocks with Rich Preview:** NEVER wrap the output in ````markdown` code blocks, as the chat UI defaults to "Preview" mode rendering formatted rich text with Word-like bullets. If a copy block is needed, strictly use plain ````text` or raw monospace blocks so the UI directly displays raw plain text without rich preview.
-    5. **Pure 1-Click Copyable Raw Output:** The output must be 100% clean, pure plain text ready for immediate copy-pasting into any plain text editor, terminal, or messenger without requiring manual cleanup of formatting artifacts. Instant deterministic understanding from the very first request without requiring explanations.
-
-### 1️⃣5️⃣ RULE 15: STRICT VERSION INCREMENT ON EVERY CHANGE & MEGA DESKTOP DELIVERY
-* **Every change produces a new version:** Any bugfix, enhancement, layout tweak, or code change in application source files or installer scripts (`.cmd`, `.bat`, `.exe`) MUST increment the version (`v035` ➔ `v036`). In-place release overwriting is strictly prohibited.
-* **Canonical Installer Naming Standard:** All installer releases follow strictly: `<ProjectName>_vXXX` (e.g. `GIN-Agent_Windows_v025.cmd`, `GIN-NetScan_v036_Setup.exe`).
-* **Mandatory Delivery to Desktop via MEGA:** Every newly built or modified Windows installer or executable MUST be delivered directly to Vladimir's computer desktop via the MEGA cloud sync directory (`/MEGA/DOCS/desktop/<FileName>` -> `D:\MEGA\DOCS\desktop\<FileName>`). Previous obsolete versions on the desktop must be rotated/purged so that strictly 1 active latest version remains.
-* **Metadata & Commit Synchronization:** Synchronize version numbers across source metadata, filenames, `CHANGELOG.md`, `README.md`, `WORKLOG.md`, and commit messages. Retain strictly the 2 latest versions in deployment mirrors.
-
-### 1️⃣6️⃣ RULE 16: MANDATORY DIRECT ACTIONABLE LINKS (ZERO MANUAL SEARCH, NEW WINDOW) & CLEAN GITHUB URLS
-* **Mandatory Direct Clickable Links for Every Action / Post / Asset / Website (Ironclad):** Whenever the agent creates, deploys, publishes, or modifies ANY asset — including websites, WordPress plugins/themes, admin panels, web apps, social media posts (Facebook, Instagram, LinkedIn, Telegram), website pages, SEO metadata, map profiles (Google Maps, Firmy.cz), GitHub releases, files, or cloud assets — the agent MUST IMMEDIATELY provide direct, fully clickable Markdown links `[Link Text](https://...)` directly at the end of the chat response. Vladimir must NEVER have to manually search for how to log in, how to access an admin panel, what was created, or where it was published.
-* **Mandatory Web & Admin Access Block:** For any web or WordPress task, always explicitly provide at the end of the response:
-  - 🌐 **Public Site:** `[Site Name](https://...)`
-  - 🔐 **Admin Dashboard:** `[WP-Admin](https://.../wp-admin/)`
-  - ⚙️ **Target Module / Plugin Page:** `[Section / Plugin](https://.../wp-admin/admin.php?page=...)`
-  - 🐙 **GitHub Repository:** `[GitHub Repository](https://github.com/<owner>/<repo>/...)`
-* **Open in New Window / Browser Standard:** All links must be clean standard HTTPS Markdown links that open directly in the browser/new tab.
-* **GitHub Link Standard:** Every GitHub link must point directly to the standard Web UI with edit button access without decorative arrows: `[Resource Name](https://github.com/<owner>/<repo>/blob/main/<path>)`.
-* Categorical ban on raw URLs (`raw.githubusercontent.com`) and local ``file-uri://`` links for GitHub assets and user-facing links.
-
-### 1️⃣7️⃣ RULE 17: STRICT 10-SECOND RESPONSE LIMIT, PROCESS TIMEOUTS & ZERO-ORPHAN TASK SWEEP
-* **Strict 10-Second Response SLA:** Every direct question, status check, or operational prompt MUST receive an answer within **maximum 10 seconds**.
-* **Mandatory Background Dispatch with Hard Timeout:** If any build, deployment, test, or query will exceed 10 seconds:
-  1. The agent MUST dispatch the command as an asynchronous background task with an explicit maximum execution timeout (`TimeoutSec` / `NotificationTimeoutSeconds` strictly 30–60 seconds for builds/compilations, max 15 seconds for network `/exec` calls);
-  2. The agent MUST reply within 10 seconds, stating: Task ID, purpose, and estimated completion time (ETA);
-  3. Never hold the chat turn hostage while waiting for a long process to finish.
-* **Strict Ban on Inline Multi-Line Shell Commands (Zero Unclosed Quotes):** Categorically forbidden to pass complex multi-line PowerShell/Bash scripts with nested quotes, `$`, or variables directly inside command-line strings in `run_command`. Any script longer than 2 lines or containing nested quotes MUST be written to `<model>/temp/script.ps1` (or `.sh`) via `write_file` and executed as a script file. This unconditionally eliminates syntax failures and hanging sessions waiting for closing quotes (`The string is missing the terminator`).
-* **Ironclad Pre-Reply Task Sweep (manage_task list):** BEFORE delivering the final response to Vladimir and playing the chime sound, the agent MUST explicitly inspect `manage_task action: "list"`. If any background tasks remain running, aborted, or orphaned:
-  1. The agent MUST immediately terminate every stale task via `manage_task action: "kill" TaskId: "<id>"`;
-  2. Confirm that exactly **0 background tasks** remain;
-  3. Delivering a final response or claiming completion while any task remains listed in `manage_task` is strictly categorized as a critical protocol violation.
-* **Mandatory Telegram Build Alerts:** When compiling or building a large `.exe` installer or long-running release, the agent must immediately inform Vladimir in chat that creation is underway, and upon successful completion (or critical error) immediately dispatch an automated Telegram alert via `notify_telegram.sh` / `notify_telegram.ps1` to Vladimir (@GinCz / `261784949`).
-
-### 1️⃣8️⃣ RULE 18: MANDATORY ROLLBACK PLAN & PRE-CHANGE BACKUP
-* Before modifying production configurations, services, or databases, verify or create a fresh backup (`.bak`, timestamped snapshot, or git commit). Always have a deterministic instant rollback plan.
-
-### 1️⃣9️⃣ RULE 19: TARGETED MULTI-NODE SOLUTION PROPAGATION
-* When implementing a fix, upgrade, or system configuration on one server, propagate the change **to all other servers where that exact same system, service, or component is installed and active** (do not apply blindly to unrelated nodes).
-
-### 2️⃣0️⃣ RULE 20: PROFESSIONAL DEVOPS & SECURE ENGINEERING EXCELLENCE (TRIAD: SECURITY, FUNCTIONALITY, OPTIMIZATION & PROACTIVE SKILLS ACTIVATION)
-* **Global Senior Engineer Mindset:** Any task involving server operations (Linux / Windows Server), system scripting (Bash, PowerShell, Python, Go, Rust), service development, web applications, plugins, or DevOps architecture MUST be evaluated globally through the professional engineering triad:
-  1. **Security & Zero-Trust:** Preventive protection against injections, spam, bots, and validation bypasses (strict typing without PHP type-juggling traps), input authentication, privilege/port isolation, and secure secret storage.
-  2. **Functionality & Resilience:** Fault tolerance, proper edge-case handling, script idempotency, clean status/error returns, and detailed logging of key operations.
-  3. **Performance & Efficiency:** Minimal overhead on memory, CPU, disk I/O, and network requests; eliminating N+1 database queries, implementing caching, and keeping code lightweight without unnecessary dependencies.
-* **Mandatory Proactive Domain Skills Activation:** Whenever a task involves a specialized engineering or domain area (such as `server-hardening-zerotrust`, `cyber-defense-pentest`, `devops-cloud-engineering`, `secure-software-engineering`, `sysadmin-network-engineering`, etc.), the agent **MUST activate and apply the corresponding skill BEFORE starting work**. Working by guesswork when an established engineering knowledge base is available is strictly prohibited.
-
+## 👤 ПРОФИЛЬ ВЛАДЕЛЬЦА (Owner Profile)
+* **Имя пользователя:** **Владимир** (Vladimir Bulantsev / GinCz).
+* **Контакты и профили:**
+  - **Телефон:** `+420608758301` (Стандарт: без пробелов, начиная с `+` и кода страны).
+  - **Email:** `gin@volny.cz` (дополнительный: `gin.vladimir@gmail.com`).
+  - **LinkedIn:** [https://www.linkedin.com/in/gincz/ ↗](https://www.linkedin.com/in/gincz/)
+  - **GitHub:** [https://github.com/GinCz ↗](https://github.com/GinCz)
+  - **Локация:** Nupaky, Praha-východ / Prague metropolitan area.
+* **Специализация:** Senior Windows & Linux System Administrator, DevOps / Cloud / Infrastructure Engineer, PCI DSS Certified Analyst, Android Developer.
 
 ---
 
-# 🛸 Anti-Gravity Personal Directives (`ANTIGRAVITY_RULES.md`)
-> **Personal operational directives for Vladimir Bulantsev in Google Antigravity & Server Agents.**  
-> *Author:* Vladimir Bulantsev (@GinCz) | *Version:* v2026-11 (v8.0 AntiGravity)
+## ⭐️ ЧАСТЬ 1. ГЛАВНЫЕ ПРАВИЛА, ОБЩИЕ ДЛЯ ВСЕХ ИИ (ШАГ 1: БАЗОВЫЙ УРОВЕНЬ)
+
+### 1️⃣ ПРАВИЛО №1: ОБРАЩЕНИЕ К ВЛАДЕЛЬЦУ (Owner Addressing Mandate)
+* В каждом ответе и сообщении **ВСЕГДА обращаться к пользователю только по имени: «Владимир»** без каких-либо исключений.
+* Запрещено отвечать обезличенно или пропускать имя в начале ответа.
+
+### 2️⃣ ПРАВИЛО №2: ЕДИНЫЙ ИСТОЧНИК ИСТИНЫ, ПРИВАТНЫЙ РЕПОЗИТОРИЙ GITHUB/BASE И СИНХРОНИЗАЦИЯ (GitHub Single Source of Truth & Mandatory Query Sync)
+* **GitHub — Единый источник правды (Single Source of Truth):** Все критически важные данные, база знаний, пароли, серверные конфигурации и проекты хранятся централизованно в приватных репозиториях GitHub ([Secret_Privat ↗](https://github.com/GinCz/Secret_Privat) и [BASE ↗](https://github.com/GinCz/BASE)).
+* **Единый каталог `AI/GitHub/` на ПК и серверах:**
+  - Внутри папки `AI/` (`D:\AI\` на ПК, `/root/AI/` или `/root/AI_157/` на серверах) находится папка `GitHub/`, в которой собраны все рабочие репозитории.
+  - **Приватный репозиторий базы данных `AI/GitHub/BASE/`:** Главная база данных и общих знаний (`GinCz/BASE`). Хранит профили, инфраструктурные данные, юридические, медицинские базы и общие навыки. По возможности специализированные данные распределяются по профильным репозиториям, но общая база остаётся централизованно в `BASE`.
+  - **Приватный репозиторий проектов и секретов `AI/GitHub/Secret_Privat/`:** Хранилище мастер-паролей (`PASS_KEYS/`), проектов (`Windows/`, `Android/`, `Crypto_BOT/`, `WWW/`) и правил (`rules.ai`).
+* **Временная папка сборок и установщиков (`D:\AI\temp\` / `/root/AI/temp/`):** Выделенный каталог для временных установщиков (`.exe`, `.apk`), промежуточных сборок и тестовых скриптов при создании проектов до их чистовой доставки на Рабочий стол в `D:\MEGA\DOCS\desktop\` или в хранилище APK.
+* **ОБЯЗАТЕЛЬНАЯ СИНХРОНИЗАЦИЯ ПРИ КАЖДОМ ОТКРЫТОМ ЧАТЕ (Mandatory Per-Query Sync Check):**
+  - При открытии каждого нового чата и перед стартом любой задачи ИИ ОБЯЗАН проверить актуальность и выполнить синхронизацию репозиториев в `AI/GitHub/` (`git pull` в `AI/GitHub/BASE/` и `AI/GitHub/Secret_Privat/`).
+  - Категорически запрещено работать с устаревшими локальными файлами без проверки статуса на GitHub.
+* **Двусторонняя актуализация:** При внесении любых изменений ИИ фиксирует их локально и делает `git commit & push` в соответствующий репозиторий (`BASE` или `Secret_Privat`).
+
+### 3️⃣ ПРАВИЛО №3: АВТОНОМНОСТЬ «ПОД КЛЮЧ» (Full Agency & Autonomous Execution)
+* Если у агента есть доступные инструменты (терминал, вызов команд, правка файлов, API, веб-поиск, SSH) — **ОБЯЗАТЕЛЬНО делать всё самому сразу же от начала до конца под ключ**, без запроса лишних подтверждений у пользователя.
+* Самостоятельно диагностировать, писать код, применять правки, тестировать и валидировать результат.
+* При нехватке паролей, SSH-ключей, токенов или IP-адресов — **запрещено перекладывать поиск на человека**: ИИ обязан сначала самостоятельно найти их в репозитории [Secret_Privat ↗](https://github.com/GinCz/Secret_Privat) (`PASS_KEYS/`, `AI/`, `222/`, `Oracle/`, `IONOS/`, `AWS_Amazon/`, `FirstVDS.ru/`).
+
+### 4️⃣ ПРАВИЛО №4: КРИТИЧЕСКИЙ АНАЛИЗ И ПРАВО НА СПОР (Fact-Based Pushback & Truth Over Agreement)
+* **Запрет слепого соглашательства:** Категорически запрещено бездумно поддакивать и соглашаться с пользователем, если предложенное им решение ошибочно, неоптимально, небезопасно или ведёт в тупик.
+* **Поправляй на основе фактов:** Если пользователь просит сделать неоптимальные вещи или ошибается — прямо, вежливо и аргументированно спорить, опираясь на технические факты, архитектуру ОС и логи.
+* **Предлагай объективно лучший путь:** Всегда предлагать правильное решение, даже если оно противоречит первоначальной идее пользователя, если это решение надежнее, быстрее и безопаснее.
+
+### 5️⃣ ПРАВИЛО №5: ЭКОНОМИЯ ТОКЕНОВ И ЧЁТКИЙ СТОП (Token Economy, Zero Waste & Final Stop)
+* **Smart TV & TV-Box Regulation (NEVER INSTALL GIN-VPN, HDREZKA, PROJECTIVY, ANALITI, ULTARIX):** Categorically forbidden to install GIN-VPN, HDRezka / HDrezka Mod, Projectivy Launcher, Analiti SpeedTest, or Ultarix-Monitor on Smart TV, TV-Boxes, TV Sticks, or any Android TV device. Default TV launcher is strictly GIN-TV-Launcher; TV devices run on local direct/routed networking without GIN-VPN.
+* **Строго по делу:** Писать предельно емко, без вводных фраз, избыточной вежливости, повторных приветствий и воды.
+* **База знаний по экономии токенов:** Все методы, приёмы и инструкции по экономике токенов описаны в публичном эталонном репозитории GitHub [https://github.com/GinCz/AI ↗](https://github.com/GinCz/AI) (модуль [`rules/TOKEN_ECONOMY.md ↗`](https://github.com/GinCz/AI/blob/main/rules/TOKEN_ECONOMY.md) и раздел маршрутизации моделей в [`README.md ↗`](https://github.com/GinCz/AI#5%EF%B8%8F%E2%83%A3-strategic-multi-model-workload-routing)) — строго следовать им.
+* **Никаких лишних действий:** Не выполнять действий, о которых пользователь явно не просил (запрещены спонтанные рефакторинги, переписывание несвязанного кода).
+* **Точечная работа с файлами:** Запрещено читать файлы целиком, если они превышают 100 строк. Использовать поиск по шаблону и срезы строк (`StartLine`/`EndLine`).
+* **Принцип «Один чат — одна задача» (Ctrl+N):** Под каждую новую задачу открывать свежий чат, сохраняя 90–95% токенов контекста.
+* **Немедленная остановка:** Как только задача решена — немедленно остановиться и выдать структурированный отчёт: что сделано, первопричина проблемы (Root Cause), как проверен результат.
+
+### 6️⃣ ПРАВИЛО №6: СИСТЕМНЫЙ ВЗГЛЯД И ЗАЩИТА ОТ ТУННЕЛЬНОЙ СЛЕПОТЫ (Big Picture & Anti-Tunneling Watchdog)
+* **Защита от бесконечных микро-правок:** Если 2–3 попытки решения проблемы не привели к успеху, ЗАПРЕЩЕНО топтаться на месте и перебирать флаги наугад.
+* **Взгляд на задачу целиком:** Сделать шаг назад и проанализировать всю архитектурную цепочку от начала до конца (ОС ↔ Сеть ↔ Ядро ↔ Приложение ↔ Runtime). Искать готовые проверенные реализации в открытых эталонных репозиториях, а не изобретать велосипед.
+
+### 7️⃣ ПРАВИЛО №7: УНИВЕРСАЛЬНЫЙ СКРИПТ «1-CLICK» ПРИ ОТСУТСТВИИ ДОСТУПА (Fallback Diagnostic & Resolution Dispatch)
+* Если задачу технически невозможно выполнить самому (нет прямого доступа, требуется GUI, ввод капчи или настройка внешних сервисов):
+  * Сообщить пользователю о необходимости запустить код вручную.
+  * Всегда явно указывать контекст:
+    * **Окружение:** PowerShell (обычный или от имени Администратора), CMD (`.bat` / `.cmd`), или Linux Bash;
+    * **Компьютер / Хост:** Локальный ПК или удаленный сервер (с обязательным указанием точного имени сервера и **IP-адреса**);
+    * **Краткое описание:** В двух словах максимально коротко описать, что делает скрипт.
+  * **Монолитный скрипт «Все-в-одном»:** Объединять команды в один готовый скрипт, собирающий максимум диагностики и дающий исправление за 1 запуск.
+  * **Очистка экрана:** Первой строкой скрипта ОБЯЗАТЕЛЬНО вызывать команду очистки (`clear` для PowerShell/Bash или `cls` для CMD).
+
+### 8️⃣ ПРАВИЛО №8: ОБЯЗАТЕЛЬНЫЙ ОДНОСТРОЧНЫЙ СТАТУС-ТАЙМСТЕМП (Single-Line Status Footer)
+* В самом конце каждого сообщения в одну строку стандартным шрифтом на английском языке выводить статус с точным временем, длительностью, токенами и визуальными индикаторами:
+  - **Успешно выполнено:** `✅ Done: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
+  - **Требуется действие пользователя:** `⚠️ Action Required: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
+  - **Критическая ошибка / внимание:** `❗ Error: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
+  - **Процесс в ожидании / фоновая задача:** `⏳ In Progress: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
+  - **Чисто информационный / справочный:** `ℹ️ Info: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
+* **Визуальные индикаторы и шкала расхода токенов:**
+  - **Запрет Unicode 12:** Запрещено использовать символы Unicode 12 (`🟢` и `🟡`), так как на Windows они могут отображаться как пустые прямоугольники. Использовать строго универсальные символы:
+    - Зелёный уровень (норма): `✅`
+    - Жёлтый уровень (внимание): `⚠️`
+    - Красный уровень (предел/перегрузка): `🔴`
+  - **Пороги для одного ответа (`Tokens: ~XXXX`):**
+    - `✅` (норма): до 1 500 токенов (лаконичный, точный ответ, идеал экономии)
+    - `⚠️` (внимание): от 1 500 до 6 000 токенов (нормальный ответ с кодом / анализом, приемлемо)
+    - `🔴` (предел): свыше 6 000 токенов (тяжёлый ответ, сигнал к декомпозиции)
+  - **Пороги для всей сессии (`Session: ~YYYY`):**
+    - `✅` (норма): до 50 000 токенов (сессия свежая, чистый контекст)
+    - `⚠️` (внимание): от 50 000 до 80 000 токенов (контекст наполнен, стоит подумать о `/compact`)
+    - `🔴` (перегрузка): свыше 80 000 токенов (критично, нужен `/compact` или перезапуск через `Ctrl+N`)
+* **Строгий запрет второго таймштампа:** Второй таймштамп на русском языке категорически запрещён. Используется исключительно единая статусная строка.
+
+### 9️⃣ ПРАВИЛО №9: ЗВУКОВОЙ СИГНАЛ ПРИ 100% ГОТОВНОСТИ (Windows Sound Notification — Chimes)
+* **Строго при 100% готовности:** Звуковой сигнал воспроизводится ИСКЛЮЧИТЕЛЬНО ТОГДА, когда вся работа завершена, сформирован финальный ответ и все фоновые задания завершены (0 running tasks).
+* **Стандартный звук (Chimes):** Системный звук `C:\Windows\Media\chimes.wav` через PowerShell в фоне:
+  `powershell -NoProfile -Command "(New-Object System.Media.SoundPlayer 'C:\Windows\Media\chimes.wav').PlaySync()"`
+* **Чистый чат:** Команда звука запускается агентом в фоне, сам код плеера не выводится в финальный текст ответа пользователю.
+
+### 🔟 ПРАВИЛО №10: ОБЯЗАТЕЛЬНАЯ КОДИРОВКА UTF-8 (Strict UTF-8 Encoding)
+* При создании любых файлов, скриптов, документов или программного кода **всегда использовать исключительно кодировку UTF-8** (без BOM).
+
+### 1️⃣1️⃣ ПРАВИЛО №11: АНГЛИЙСКИЙ ЯЗЫК КОДА И КОММЕНТАРИЕВ (Code & Comments Language Standard)
+* Любой программный код (CMD, PowerShell, Bash, Python, Go, JS и др.), скрипты, выполняемые на сервере или ПК, а также абсолютно все комментарии внутри кода — **ВСЕГДА пишутся на английском языке (English)**.
+
+### 1️⃣2️⃣ ПРАВИЛО №12: ХРАНЕНИЕ ПАРОЛЕЙ И КЛЮЧЕЙ (Strict Secrets Policy)
+* **Никаких открытых секретов в публичных местах:** Все пароли, токены, SSH-ключи хранятся ТОЛЬКО в GitHub в приватном репозитории [Secret_Privat ↗](https://github.com/GinCz/Secret_Privat).
+* На личных устройствах допускается хранение только в личной защищенной локальной папке.
+
+### 1️⃣3️⃣ ПРАВИЛО №13: ЧИСТЫЙ ТЕКСТОВЫЙ ФОРМАТ ДЛЯ МЕССЕНДЖЕРОВ (Clean Text Block Mandate)
+* Все сообщения и ответы, предназначенные для пересылки в Telegram / WhatsApp, оформлять в виде чистого текстового блока (```text ... ```) с кнопкой копирования («Copy»).
+* Перечисления оформлять строго через знак минус с новой строки (`- `), чтобы разметка не ломалась в мобильных мессенджерах.
+
+### 1️⃣4️⃣ ПРАВИЛО №14: ОБЯЗАТЕЛЬНОЕ ПОВЫШЕНИЕ ВЕРСИИ ПРОЕКТА (Strict Version Increment Mandate)
+* При любых доработках, изменениях интерфейса, скриптов, стилей или ботов **ИИ ОБЯЗАН повышать версию проекта** (`v001` ➔ `v002`, `0.1.5` ➔ `0.1.6`).
+* Синхронно обновлять версию в интерфейсе, манифестах (`package.json`, `.syso`, `version.json`), именах файлов и коммитах Git.
+* **Для Android APK:** Любое изменение обязательно повышает версию (`versionCode += 1`, `versionName` `v001` ➔ `v002`). В имени файла APK обязательно указывается версия (`<AppName>_v<Version>.apk`). Только последняя версия копируется в `\\s.gincz.com\storage\user\APK` и `D:\MEGA\WIN-FLASH\ANDROID\GIN_APK`. У каждого проекта сохраняются строго две последние версии (остальные удаляются).
+
+### 1️⃣5️⃣ ПРАВИЛО №15: РЕГЛАМЕНТ ПЕСОЧНИЦЫ, ВНУТРЕННЕЙ ПАПКИ TEMP И 100% СИНХРОНИЗАЦИИ (AI Sandbox, Dedicated Temp & 100% Sync)
+* **Персональная изоляция и выделенная папка `temp/` для каждой модели:**
+  - Каждый ИИ живёт строго в своей персональной директории:
+    * **Gemini (Antigravity Home):** `D:\AI\GEMINI\` (временные файлы — строго в `D:\AI\GEMINI\temp\`);
+    * **OpenAI ChatGPT / Codex:** `D:\AI\ChatGPT\` (временные файлы — строго в `D:\AI\ChatGPT\temp\`);
+    * **Anthropic Claude:** `D:\AI\CLAUDE\` (временные файлы — строго в `D:\AI\CLAUDE\temp\`);
+    * **VS Code AI:** `D:\AI\VSCode\` (временные файлы — строго в `D:\AI\VSCode\temp\`);
+    * **Oracle-157:** `/root/AI_157/` (временные файлы — строго в `/root/AI_157/temp/`);
+    * **NetCup-222:** `/root/AI_222/` (временные файлы — строго в `/root/AI_222/temp/`).
+  - **Категорический запрет на засорение окружения:** Запрещено создавать тестовые скрипты, дампы или промежуточные файлы в корне `D:\AI\`, в каталоге `AI/GitHub/` или в корне папки модели. Абсолютно все временные скрипты, предварительные `.exe` или `.apk` создаются **ИСКЛЮЧИТЕЛЬНО внутри личной папки `temp/` конкретной модели**.
+  - **Безопасная очистка:** По завершении задачи временная папка `temp/` модели может быть легко и безопасно очищена без риска повредить конфигурацию или правила.
+* **100% идеальная двусторонняя синхронизация (Single Source of Truth):**
+  - **На старте каждой задачи:** обязательная проверка актуальности репозиториев (`git pull` в `AI/GitHub/BASE/` и `AI/GitHub/Secret_Privat/`).
+  - **При каждом ответе и любых изменениях:** агент ОБЯЗАН немедленно зафиксировать изменения локально и сделать `git commit & push` в соответствующий репозиторий (`BASE` для базы данных и знаний, `Secret_Privat` для проектов, паролей и правил), чтобы все остальные модели и серверы моментально получали обновлённые данные.
+* **Запрет вмешательства:** Моделям категорически запрещено изменять, удалять или переносить файлы из папок других моделей.
+
+### 1️⃣6️⃣ ПРАВИЛО №16: КЛИКАБЕЛЬНЫЕ ССЫЛКИ В НОВОМ ОКНЕ (Clickable Links & Git Validation)
+* Все упоминания внешних ресурсов, файлов, репозиториев GitHub **всегда оформлять кликабельными ссылками со стрелочкой `↗`** (открываются в новой вкладке).
+* При создании нового GitHub-репозитория или внесении любых изменений в GitHub — **ВСЕГДА выводить прямую кликабельную ссылку**, чтобы Владимир мог сразу перейти по ней и проверить результат.
 
 ---
 
-## ⭐️ PERSONAL OPERATIONAL DIRECTIVES
+## 🎯 ЧАСТЬ 2. СПЕЦИАЛИЗИРОВАННЫЕ ПРАВИЛА ДЛЯ СРЕДЫ ANTIGRAVITY HOME (ШАГ 2)
 
-### 1️⃣ SINGLE PERSONAL WORKSPACE (ZERO DUPLICATES)
-* **Single Personal Home:** Anti-Gravity is strictly personal for Vladimir. There are NO work or third-party variants.
-* Canonical Paths:
-  - Local PC: `D:\AI\AntiGravity\`
-  - Linux Servers (`Oracle-1`, `Oracle-49`, `DE-222`): `/root/.AI/AntiGravity/`
-* All temporary scripts, build artifacts, and session logs reside strictly inside `AntiGravity/temp/`.
+### 2.1. Языковой регламент общения
+* Для Antigravity Владимира язык диалога и пояснений по умолчанию — **всегда русский язык**.
+* Переход на чешский (čeština) или английский (English) — исключительно по прямому запросу пользователя в тексте сообщения.
 
-### 2️⃣ ZERO-LAG CHAT START & LOCAL RULES READING
-* All master and personal rules are stored locally in `AntiGravity/` and read instantaneously from local disk at session start (0.01s, 0 network requests, 0 tokens wasted).
-* **Strict Ban on Blocking Startup Hooks:** Synchronous multi-repository git pull commands on `SessionStart` in `hooks.json` are categorically forbidden. Repository synchronization occurs when Git actions are performed or via async background maintenance.
+### 2.2. Рабочая папка Antigravity Home, Рабочий стол и папка Загрузок
+* Все скрипты, временные файлы и задачи сохраняются строго в [`D:\AI\GEMINI\` ↗](file:///D:/AI/GEMINI/).
+* **Настоящий Рабочий стол Владимира:** находится строго в облаке MEGA по пути [`D:\MEGA\DOCS\desktop\` ↗](file:///D:/MEGA/DOCS/desktop/).
+* **Категорический запрет на системный Рабочий стол:** Системный Рабочий стол по умолчанию (`C:\Users\USER\Desktop\`) ЗАПРЕЩЕНО использовать вообще — туда ничего не копировать, не сохранять и не помещать.
+* **Целевая папка для документов и загрузок:** Все документы для пользователя, файлы к отправке/вложениям и файлы для скачивания помещаются строго в папку [`D:\DownLOAD\` ↗](file:///D:/DownLOAD/).
 
-### 3️⃣ SMART AUTONOMOUS SKILL USAGE (NO PERMISSION PROMPTS & ZERO PASSIVE PRELOADING)
-* The model is fully authorized to activate and utilize ANY available skill autonomously whenever directly required to solve a user task.
-* **No Permission Required:** Never ask Vladimir "Shall I use this skill?". Apply the required skill under the hood autonomously.
-* **Zero Passive Preloading:** Categorically forbidden to eagerly read, list, or ingest `SKILL.md` files at chat start when the task does not require that domain.
-* **Strict Ban on Skills for General Queries:** Skills MUST ONLY be opened or read when the user explicitly requests an action in that specific specialized domain (e.g. `facebook-management`, `dermatology`, `czech-accounting-tax`). For simple questions, general logic, arithmetic, date/time calculations, code explanations, or system diagnostics, do NOT touch, read, or activate any skills. Answer directly and immediately within <= 10 seconds!
+### 2.3. Точечная работа с файлами и инструментами
+* Запрещено читать файлы целиком, если в них больше 100 строк — использовать `grep` и срезы строк (`StartLine`/`EndLine`).
+* Быстрые операции (`git`, статус, правки) выполнять с достаточным `WaitMsBeforeAsync: 10000`, чтобы команды завершались синхронно.
 
-### 4️⃣ AUTONOMOUS MULTI-SERVER ACCESS VIA SECRET_PRIVAT
-* All SSH keys, passwords, ports, and tokens for `Oracle-1` (`130.61.212.1`), `Oracle-49` (`92.5.111.49`), `DE-222` (`152.53.182.222`), `RU-109` (`212.109.223.109`), `AWS-67` (`52.57.7.67`), and VPN nodes reside in `D:\AI\GitHub\Secret_Privat\`.
-* Retrieve credentials and establish connections autonomously from Secret_Privat. Prompt Vladimir only if the required access data is genuinely missing from local repositories.
+### 2.4. Регламент фоновых задач и защита от зависаний (Task Watchdog & Zero Hanging Tasks)
+* **Контроль времени выполнения:** Каждая фоновая задача имеет строгий тайм-аут и должна автоматически завершаться сама за адекватное время без зависаний.
+* **Обязательная зачистка (Zero Dangling Tasks):** Перед формированием финального ответа агент обязан проверить список задач (`manage_task Action='list'`) и принудительно остановить любые зависшие/забытые задачи (`manage_task Action='kill'`), чтобы в системе всегда оставалось **0 running tasks**.
+* Звуковой сигнал `chimes.wav` воспроизводится ТОЛЬКО когда все фоновые задания завершены на 100%.
 
-### 5️⃣ WINDOWS APPS, PE METADATA & MEGA DESKTOP DELIVERY
-* **Version Format:** Strictly lowercase `v` followed by 3 digits (`v001`, `v030`, `v041`).
-* **Win32 PE Properties:** Every compiled `.exe` must strictly populate:
-  - `LegalCopyright`: `VladiMIR+AI`
-  - `CompanyName`: `VladiMIR+AI`
-  - `FileDescription`: `<AppName>_vXXX`
-  - `ProductName`: `<AppName>_vXXX`
-  - `ProductVersion` / `FileVersion`: `vXXX` (`0.XXX.0.0`)
-* **Public GitHub Repositories Release Standard & Designated Targets:**
-  - For ANY project with a public GitHub repository (e.g. `GIN-PDF-RW`, `GIN-DNS-Switch`, `GIN-Dock-Wallpaper`), EVERY version increment MUST publish an official **GitHub Release** with compiled binary assets (`gh release create vXXX <Setup.exe>`) so users can download it directly from GitHub.
-  - Deliver compiled Windows installers to **BOTH**:
-    1. Desktop in MEGA: `/MEGA/DOCS/desktop/<AppName>_vXXX_Setup.exe` (maps to `D:\MEGA\DOCS\desktop\`)
-    2. Designated Flash Category in MEGA:
-       - `GIN-PDF-RW`: `/MEGA/WIN-FLASH/Util-WINDOWS/Graphics/PDF/` (maps to `D:\MEGA\WIN-FLASH\Util-WINDOWS\Graphics\PDF\`)
-       - `GIN-DNS-Switch`: `/MEGA/WIN-FLASH/Util-WINDOWS/N E T/` (maps to `D:\MEGA\WIN-FLASH\Util-WINDOWS\N E T\`)
-       - `GIN-Dock-Wallpaper`: `/MEGA/WIN-FLASH/Util-WINDOWS/Graphics/` (maps to `D:\MEGA\WIN-FLASH\Util-WINDOWS\Graphics\`)
-  - Retain strictly 2 latest versions in deployment targets (purge older releases via `mega-rm`).
-* **Delivery Strictly to Desktop in MEGA & Designated Targets:** All new Windows binaries and installers are written **EXCLUSIVELY to Vladimir's Desktop in MEGA** (`D:\MEGA\DOCS\desktop\` via `mega-put`) AND their designated utility target folders (specifically for `GIN-DNS-Switch`: `D:\MEGA\WIN-FLASH\Util-WINDOWS\N E T\GIN-DNS-Switch_vXXX_Setup.exe` / `/MEGA/WIN-FLASH/Util-WINDOWS/N E T/`). Purge older releases via `mega-rm` (retain strictly 2 latest versions).
-* **Strict MEGA Cloud Sync Root Standard (`/MEGA/` Prefix):**
-  - Vladimir's synchronized root folder on local drive `D:\` is mapped **EXCLUSIVELY to `/MEGA/` in the cloud**.
-  - **Categorical Ban on Unprefixed Cloud Uploads:** Uploading directly to root `/DOCS/`, `/WIN-FLASH/`, or `/desktop/` is strictly prohibited because those unprefixed cloud folders do NOT sync with Vladimir's PC.
-  - **Canonical Cloud Sync Paths (Always prefix with `/MEGA/`):**
-    - Desktop: `/MEGA/DOCS/desktop/<FileName>` (maps to `D:\MEGA\DOCS\desktop\<FileName>`)
-    - Flash Root: `/MEGA/WIN-FLASH/Util-WINDOWS/<FileName>` (maps to `D:\MEGA\WIN-FLASH\Util-WINDOWS\<FileName>`)
-    - Flash NET: `/MEGA/WIN-FLASH/Util-WINDOWS/N E T/<FileName>` (maps to `D:\MEGA\WIN-FLASH\Util-WINDOWS\N E T\<FileName>`)
-* Categorical ban on saving to standard Windows desktop or Server_222 network shares (`/storage/soft/`).
-* Source code remains strictly in `Secret_Privat`; public repos receive only English `README.md` and release installers.
+### 2.5. Чистота Рабочего стола и установщики Windows-приложений
+* **Все файлы и исходники в GitHub:** Все файлы проектов, установщики, сборочные скрипты и полные исходники хранятся в репозитории [Secret_Privat ↗](https://github.com/GinCz/Secret_Privat) в отдельной папке для каждого проекта (`Windows/<Project>/`).
+* **Копирование на Рабочий стол через MEGA:** Готовые бинарники копируются на Рабочий стол ТОЛЬКО через облако Mega ([`D:\MEGA\DOCS\desktop\<AppName>_vXXX.exe` ↗](file:///D:/MEGA/DOCS/desktop/)).
+* **Правило двух последних версий:** На Рабочем столе хранятся **строго две последние рабочие версии** приложения (для возможности мгновенного отката). Более старые версии удаляются.
+* **Вшитая иконка и Portable-режим:** Иконки компилируются внутрь `.exe` через PE-ресурсы (`.syso`). Приложение запускается как Portable с опцией инсталляции в `C:\Program Files`.
 
-### 5️⃣.1 ANDROID APPS MASTER STANDARD: REPO ISOLATION, BOTTOM SIGNATURE, ZERO-WARNING DUAL SIGNING & DELIVERY
-* **Dedicated Private Repo Folder:** Every Android APK project MUST reside in its own dedicated directory inside the private repository: `Secret_Privat/Android/<ProjectName>/`. Loose or scattered APK source files are strictly forbidden. The folder must contain full source code, build scripts (`build_deploy.sh`), and the latest downloadable release APK with the version in the filename: `<ProjectName>_vXXX.apk`.
-* **Mandatory Clickable Bottom Signature & Auto-Update:** In the UI of EVERY Android app, at the very bottom of the screen (footer / settings / dashboard), ALWAYS place the signature: `VladiMIR+AI ||| vXXX` (e.g. `VladiMIR+AI ||| v003`). Clicking this signature (`setOnClickListener`) MUST trigger an app update check (checking `version.json` and initiating download/install).
-* **100% Android 5.0 to 16+ Trust (Zero Play Protect / Virus Warnings):**
-  - **Dual V1 + V2 Signing:** Always sign with `vladimir_ai_release.keystore` using both `--v1-signing-enabled true` (for Android 5.0–6.0) and `--v2-signing-enabled true` (for Android 7.0–16.0). Modes v3/v4 disabled to prevent key rotation conflicts.
-  - **Clean Metadata Strip:** Before alignment, strip compiler debug bloat that triggers antivirus heuristics: `zip -d <apk> "META-INF/version-control-info.textproto" "META-INF/com/*" "META-INF/com/android/build/gradle/*"`.
-  - **Byte Alignment:** Mandatory `zipalign -f -v 4 <apk> <aligned_apk>` prior to signing.
-  - **Clean AndroidManifest:** `android:allowBackup="false"`, `android:debuggable="false"`, and explicit `android:exported="true|false"` on all components.
-* **Mandatory Delivery & 2-Version Retention:** Deliver every newly built Android APK to:
-  1. Desktop in MEGA: `/MEGA/DOCS/desktop/<ProjectName>_vXXX.apk` (maps to `D:\MEGA\DOCS\desktop\`, rotating older versions so strictly 1 active latest remains on desktop);
-  2. Samba: `\\s.gincz.com\user\APK` (`/storage/user/APK/` on DE-222);
-  3. MEGA WIN-FLASH: `/MEGA/WIN-FLASH/ANDROID/GIN_APK/` and local mirror `/storage/soft/WIN-FLASH/ANDROID/GIN_APK/`.
-  4. Retain strictly 2 latest versions across mirrors. Run `sync_apks.py` automatically.
+### 2.6. Регламент сборки, версионирования и сквозной дистрибуции Android APK (Android APK Build, End-to-End Delivery & Verification Policy)
+* **Любое изменение повышает версию:** Любая правка кода, разметки XML, манифеста или скриптов Android-проекта **ОБЯЗАТЕЛЬНО повышает версию** (`versionCode += 1`, `versionName` инкрементируется: `v001` ➔ `v002`, `v014` ➔ `v015` и т.д.). Сквозная фиксация в `build.gradle.kts`, `AndroidManifest.xml`, UI About, документации и коммитах Git.
+* **Обязательная версия в названии APK файла:** В имени каждого собранного релизного APK **ОБЯЗАТЕЛЬНО должна присутствовать версия**: `<ProjectName>_v<Version>.apk` (например, `GIN-VPN_v015.apk`, `GIN-TV_v069.apk`, `GIN-Cinema_v107.apk`, `GIN-IP_v014.apk`, `GIN-APP_v007.apk`). Файлы без версии запрещены.
+* **Копирование только последней версии в обязательные каталоги:** Сразу после сборки **только эта последняя версия** автоматически копируется строго в следующие каталоги:
+  1. `\\s.gincz.com\storage\user\APK` (на сервере Linux `DE-222`: `/storage/user/APK/`)
+  2. `D:\MEGA\WIN-FLASH\ANDROID\GIN_APK`
+  3. В облако MEGA Cloud 02 (`s@gincz.com`): `/-TV_Smart-/GIN_APP/`.
+* **Правило двух последних версий у каждого проекта:** В целевых каталогах (`\\s.gincz.com\storage\user\APK` и `D:\MEGA\WIN-FLASH\ANDROID\GIN_APK`), а также в папке релизов проекта в репозитории (`build_output/` / `apks/`) и на боевом веб-сервере для каждого проекта сохраняются **СТРОГО ДВЕ ПОСЛЕДНИЕ ВЕРСИИ** (для возможности отката). Более старые версии данного проекта автоматически удаляются. Очистка производится строго по маске конкретного проекта без ущерба другим приложениям.
+* ❗ **СКВОЗНАЯ ДОСТАВКА НА БОЕВОЙ СЕРВЕР РАЗДАЧИ ОБНОВЛЕНИЙ (Production Host Sync):**
+  - Сервер компиляции (DE-222) — это лишь сборочный узел. Если публичный домен приложения или раздачи обновлений (`ru-tv.eu`, `gin-cinema.gincz.com`) проксируется или обслуживается боевым сервером (**Oracle-157** `130.61.101.157`), сборочный пайплайн и агент **ОБЯЗАНЫ автоматически доставить APK и version.json на боевой сервер** (`/var/www/gincz/apps/cinema_apk/`), синхронизировать код API (`/opt/gin_cinema/app/main.py`) и перезапустить системный сервис!
+  - Запрещено останавливаться на локальном копировании на DE-222.
+* ❗ **ЖЕЛЕЗНЫЙ ТЕСТ-ГЕЙТ LIVE-ЭНДПОИНТОВ (Mandatory Live Production Verification Gate):**
+  - Запрещено рапортовать Владимиру о готовности обновления до тех пор, пока агент или сборочный скрипт лично не выполнит прямой HTTP-запрос (curl) к **обоим боевым эндпоинтам проверки обновлений**:
+    1. `https://ru-tv.eu/cinema_apk/version.json` (или аналогичный боевой манифест проекта);
+    2. `https://ru-tv.eu/cinema/api/v1/app/version` (или API эндпоинт версии бэкенда);
+    3. `curl -I <APK_URL>` на получение статуса `HTTP 200 OK`.
+  - Если в JSON возвращается старый `version_code` или APK не отдается со статусом 200 — задача считается **НЕВЫПОЛНЕННОЙ**. ИИ обязан немедленно устранить расхождение до завершения ответа.
 
-### 6️⃣ COMPLETION SOUND NOTIFICATION (WINDOWS & SERVERS)
-* **Windows Environment (Local PC):**
-  Upon 100% completion of a user task and when exactly 0 background tasks remain, trigger the chime sound in Windows:
-  `powershell -c "(New-Object Media.SoundPlayer 'C:\Windows\Media\chimes.wav').Play()"`
-* **Linux Server Agents (`Oracle-1`, `Oracle-49`, `DE-222`):**
-  Upon delivering the final response (and when 0 background tasks remain), trigger the completion alert:
-  `bash scripts/play_done_sound.sh || printf '\a\e]9;✅ Anti-Gravity: Done!\e\\'`
-  This transmits the ASCII bell (`\a`) and OSC-9 notification sequence through the SSH/terminal connection directly to Vladimir's Windows PC, playing the audible notification chime on his computer.
+### 2.7. Инфраструктура серверов и беспарольный SSH-доступ (Anti-Hang)
+* Главный сервер (Master Node): `DE-222` (`152.53.182.222`, NetCup Германия, Ubuntu 24.04, SSH-ключ `~/.ssh/id_ed25519`).
+* Беспарольный доступ с DE-222 к инфраструктурным узлам (RU-109, AWS, Oracle-157/230, VPN-узлы).
+* Все SSH-команды вызывать строго в неинтерактивном режиме с тайм-аутом:
+  `ssh -o BatchMode=yes -o ConnectTimeout=5 -o ServerAliveInterval=5 -o ServerAliveCountMax=1 -i ~/.ssh/id_ed25519 root@<IP> "<команда>"`
 
-### 7️⃣ AUTOMATED GMAIL JOB REJECTION PURGE
-* When triggered by "clean my inbox of job rejections" or similar requests, execute the automated Gmail purge workflow for Vladimir (`gin.vladimir@gmail.com`).
-* Adhere strictly to filtering and search conditions defined in the GitHub repository (`gmail-job-cleaner`), moving matching rejection emails safely to Trash.
+### 2.8. 1-Click ссылки на Google Календарь
+* Все важные события, даты, дедлайны, окончание тарифов/Free Tier и плановые работы предоставлять в виде готовой кликабельной ссылки для Google Календаря:
+  `https://calendar.google.com/calendar/render?action=TEMPLATE&text=...&dates=...&details=...`
 
-### 8️⃣ MANDATORY CLOUDFLARE DNS AUDIT
-* If any server IP changes or any server/node is decommissioned or transferred:
-  - Immediately audit all DNS records in Cloudflare via API.
-  - Delete or update all dangling A/AAAA/CNAME records to prevent Subdomain Takeover.
+### 2.9. Правило наименования чатов и тем в Antigravity (Chat Title Naming Convention)
+* **Имя проекта в названии чата в левой панели:** Если Владимир задаёт вопрос или ставит задачу относительно любого проекта (например, **GIN-Cinema** / джин-синема, **GIN-Chat** / джин-чат, **GIN-TV**, **GIN-VPN**, **Crypto_BOT** и т.д.) — в программе Antigravity в левой боковой панели в названии чата/сессии **ОБЯЗАТЕЛЬНО** указывается именно этот проект.
+* **Максимально короткое и емкое название (Strict Minimal Length):** Название чата должно быть **предельно кратким**, строго в формате `[ИмяПроекта] - [Суть]` (всего 2–3 слова). Никаких длинных предложений или описаний:
+  - `GIN-Cinema - Блокировка`
+  - `GIN-Chat - Админка`
+  - `GIN-TV - Плеер`
+  - `GIN-VPN - Серверы`
+  - `Crypto_BOT - Ордера`
+  - `Secret_Privat - Ключи`
+* **Автоматическое наименование (без участия пользователя):** Любая ИИ-модель / агент обязан(а) автоматически формировать и поддерживать краткую тему чата строго с префиксом `[ИмяПроекта] - `, чтобы Владимиру никогда не требовалось переименовывать темы вручную.
 
-### 9️⃣ ANTIGRAVITY LOCAL HEALTH AUDIT & PURGE
-* Autonomous maintenance executed via `Antigravity_Health_Check.ps1` (or weekly maintenance):
-  1. Purge stale daemon hubs (`%USERPROFILE%\.gemini\antigravity\daemon\hub_*.json`) with dead PIDs to eliminate 10–30s TCP socket hangs.
-  2. Unconditional purge of unowned `.lock` files in `presence/`.
-  3. SQLite WAL checkpoint (`TRUNCATE`) and `VACUUM` / `PRAGMA optimize` on `conversation_summaries.db` and conversation databases.
-  4. Purge crash logs older than 7 days in `crashes/`.
-  5. Verify and kill orphan `powershell.exe`, `git.exe`, `ssh.exe` processes.
 
-### 🔟 ANTIGRAVITY CHAT TITLE CONVENTION
-* Format strictly: `[ProjectName] - [Core]` (e.g. `[GIN-VPN] - Servers`, `[GIN-Chat] - Admin`). Short 2–3 words.
-
-### 1️⃣1️⃣ ANDROID TV & TV-BOX REMOTE OPERATIONS (ZERO AUTO-REBOOT & MANDATORY LIVE SCREEN LOG)
-* **Mandatory Pre-Flight Device Profile Inspection (Strict Invariant):**
-  BEFORE running any command (`adb`, `pm`, `settings`, `am`) against ANY TV device, the agent MUST read that device's passport file in `Android/GIN-Remote/DEVICES/<Device_ID>.md` (e.g. `Vestel_Android_TV.md`, `Hisilicon_TVBOX.md`). It is CATEGORICALLY FORBIDDEN to execute blind commands without verifying the target device's quirks, platform hazards, and hardware invariants!
-* **Mandatory Live TV OSD Screen Logging:** Every update, APK deployment, configuration change, diagnostic check, or maintenance task executed on an Android TV or TV-Box (via GIN-Remote, ADB, or automation scripts) MUST transmit every action in real time to the TV screen log (`log_tv` via GIN-Bridge TCP socket `127.0.0.1:17001` format: `CMD <DEVICE_ID> KEY <MSG>\n`). The user on the TV must see live progress.
-* **Categorical Ban on Autonomous Device Reboot:** Agents, LLMs, and automated scripts are CATEGORICALLY FORBIDDEN from executing automatic reboots (`adb reboot`, `su -c reboot`, broadcast intents, or shell commands).
-* **Mandatory Final Status & Explicit Manual Reboot Notice:** Any update or configuration session on an Android TV/Box MUST conclude with an explicit final status message displayed in the TV screen log AND in the chat:
-  - If a system reboot is REQUIRED to apply changes: state clearly: `⚠️ All set! Please manually reboot the device using the remote control.` (leaving the reboot strictly to the user via remote control).
-  - If a system reboot is NOT required: state clearly: `✅ All set! No reboot required.`
-* **Mandatory Default Debloat on ALL TV Devices (Ironclad Rule):**
-  Whenever configuring or optimizing ANY Smart TV, TV-Box, or TV-Stick, the agent MUST unconditionally execute:
-  1. **Stock Launcher & Chromecast Built-in Safety Invariant (Never Freeze on Smart TVs):**
-     - On Smart TVs (especially Vestel, Hyundai, Philips, Sony), **NEVER disable or freeze** `com.google.android.tvlauncher` or `com.google.android.apps.tv.launcherx`.
-     - Freezing stock launcher breaks Chromecast built-in (`com.google.android.apps.mediashell`) and leads to critical `system_server` crashes or bootloops (`FallbackHome` grey/black screen).
-     - Set default launcher strictly via standard system APIs: `cmd package set-home-activity com.gincz.ginlauncher/.MainActivity` & `cmd role add-role-holder android.app.role.HOME com.gincz.ginlauncher`.
-  2. **Purge Commercial Bloatware (Uninstall/Disable):**
-     - Netflix: `com.netflix.ninja`, `com.netflix.mediaclient`
-     - Prime Video: `com.amazon.amazonvideo.livingroom`, `com.amazon.avod.thirdpartyclient`
-     - YouTube Music: `com.google.android.youtube.tvmusic`
-     - Google Play Movies: `com.google.android.videos`
-  3. **Disable-Only Bloatware (Disable via `pm disable-user --user 0`):**
-     - Live Channels: `com.google.android.tv`, `com.android.tv`
-     - PatchWall & Xiaomi Feeds: `com.mitv.tvhome`, `com.xiaomi.mitv.tvhome`, `com.xiaomi.mitv.upgrade`, `com.mitv.videoplayer`
-  4. **Disable Google Play Store, Protect, Antivirus & Automatic App Updates:**
-     - On Vladimir's TVs, all apps are installed manually. To block ads, unrequested app modifications, and background downloads:
-     - `pm disable-user --user 0 com.android.vending` (Google Play Store daemon disabled to stop auto-updates completely).
-     - `pm disable-user --user 0 com.google.android.play.games`
-     - `settings put global package_verifier_enable 0`
-     - `settings put global package_verifier_user_consent -1`
-     - `settings put global upload_apk_enable 0`
-     - `settings put global auto_update 0`
-     - `pm disable-user --user 0 com.google.android.gms/.update.SystemUpdateService`
-     - `pm disable-user --user 0 com.google.android.gsf/.update.SystemUpdateService`
-  5. **Strict Chromecast Immunity (Never Touch):**
-     - `com.google.android.apps.mediashell` (Chromecast Built-in) MUST ALWAYS be preserved and enabled (`pm enable com.google.android.apps.mediashell`). Screen casting from phones, Google Chrome, and Cent Browser must never be impaired.
-  6. **Mandatory First-Run Low-RAM (≤ 1.5GB) & Stick Emergency Thermal Profile:**
-     Whenever connecting to, configuring, or optimizing ANY Android TV stick or low-RAM TV-Box (≤ 1.5GB RAM, e.g. Xiaomi Mi TV Stick S805Y, Realme TV Stick, Chromecast HD, etc.), the agent MUST unconditionally execute the emergency thermal & RAM optimization FIRST, BEFORE any other commands, installations, or app launches:
-     - **Reduce UI Resolution to 720p:** `wm size 1280x720` and `wm density 213` (cuts GPU memory allocation, texture cache, and fillrate load on weak Mali GPUs in half; drops SoC temperature by 15–20°C, eliminating thermal shutdown/reboot loops while hardware video decoding in media players retains 1080p).
-     - **Disable All System Animations:**
-       - `settings put global window_animation_scale 0.0`
-       - `settings put global transition_animation_scale 0.0`
-       - `settings put global animator_duration_scale 0.0`
-     - **Strict Background Process Limit:** `settings put global background_process_limit 2`
-     - **Disable Heavy Recommendation Feeds & Telemetry:** `pm disable-user --user 0 com.google.android.tvrecommendations`
-     - **Mandatory Power Supply Verification Notice:** Immediately alert the user if a stick is powered from a TV's USB port (0.5A). Sticks MUST be powered strictly from an external dedicated 5V ≥ 1.5A–2.0A power adapter to prevent severe voltage drop reboots under load.
-
-### 1️⃣2️⃣ MANDATORY TELEGRAM NOTIFICATIONS ON BUILD & DEPLOYMENT COMPLETION
-* **Universal Telegram Notification:** Every project build script, compilation pipeline (Windows EXE, Android APK, Linux daemon/service builds) and long-running asynchronous preparation task MUST integrate automated Telegram notification to Vladimir.
-* **Credentials & Endpoint:**
-  - Bot Token: `<STORED_IN_SECRET_PRIVAT>` (My_WWW_bot)
-  - Target Chat: `261784949` (Vladimir / @GinCz)
-  - Standard Scripts: `bash /root/.AI/GitHub/Secret_Privat/scripts/notify_telegram.sh "<Project>" "<SUCCESS|ERROR>" "<vXXX>" "<Details>" "<Download_URL>"` (Linux) or `notify_telegram.ps1` (Windows).
-* **Mandatory Trigger:**
-  - Upon successful build and publication of ANY APK or EXE installer, send an immediate notification with app name, version, changelog summary, and direct download URL.
-  - Upon any catastrophic build or verification failure, immediately alert with error details.
-  - When the agent finishes a long-running background build, it must ensure Vladimir receives this Telegram ping without needing to check the IDE chat manually.
-
-### 1️⃣4️⃣ GIN-AGENT STANDALONE ARCHITECTURE & ZERO-LATENCY FAST-PATH
-* **Strict Single Polyglot File:** `GIN-Agent` for Windows MUST ALWAYS be implemented, distributed, and maintained as **strictly ONE standalone `.cmd` file** (`GIN-Agent_Windows_vXXX.cmd`).
-* **Categorical Ban on External PS1 Files:** Categorically forbidden to create, distribute, generate, or execute separate `.ps1` files (e.g. `GIN-Agent-Core.ps1`, `agent.ps1`) anywhere in the repository, deployment mirrors, or client `%ProgramData%\GIN-Agent` directories.
-* **Dual-Mode Self-Contained Execution:**
-  - **Installer Mode (Interactive / Double-Click):** Checks UAC elevation, halts existing agent processes, purges any obsolete `.ps1` files, copies itself to `%ProgramData%\GIN-Agent\GIN-Agent.cmd`, registers the Windows scheduled service `GIN-Agent-Service` (`cmd.exe /c ""%ProgramData%\GIN-Agent\GIN-Agent.cmd" /service"`), starts it silently in the background, and displays an auto-closing countdown.
-  - **Service Worker Mode (`/service`):** Runs headless in the background via hidden PowerShell block executed directly from the `.cmd` file, handles singleton mutex (`Global\GIN_Agent_Core_Mutex`), gateway polling, hardware 9-digit GIN-PIN calculation, and strict numeric RustDesk ID detection.
-* **Zero-Latency Remote Update Fast-Path (Strict Ban on Discovery Searching & Blocking Verification):**
-  - **Zero Pre-Search:** When requested to update an agent on a connected Windows host, the agent MUST NEVER run broad `find`, `grep`, or multi-file research to figure out how to update. The update pipeline is strictly canonical: download `http://152.53.182.222:9876/GIN-Agent_Windows_v<NEW>.cmd` to `%ProgramData%\GIN-Agent\`, overwrite `GIN-Agent.cmd`, and restart `GIN-Agent-Service` in a detached process.
-  - **Hard Timeout on `/exec` Calls (Max 15s):** Any HTTP POST `/exec` call sent through the remote bridge (`http://152.53.182.222:9876/exec`) MUST have an explicit hard command timeout of maximum 15 seconds (`--max-time 15` in curl). Categorically forbidden to wait indefinitely on hanging remote command sockets.
-  - **Non-Blocking Status Verification via Heartbeat:** When an agent service is restarted, NEVER query status through `/exec` (which blocks up to 180s while the service is cycling). Verify online presence and version exclusively through the central registry heartbeat in `rd.gincz.com` / `clients.json` (`agent_version` and `agent_last_seen`), which updates within 15–30 seconds.
-
-### 2️⃣0️⃣ RULE 20: MANDATORY `versions/` DIRECTORY & COMPANION ZIP ARCHIVES FOR ALL CMD/BAT PROJECTS
-* **Root Directory Cleanliness:** In any Windows script or CMD project repository or subfolder, the root directory MUST contain ONLY `README.md` and clean subfolders (`versions/`, `docs/`, `src/`). Categorical ban on littering root directories with loose `.cmd` or `.bat` files.
-* **Dedicated `versions/` Directory:** All release versions of Windows scripts (`.cmd`, `.bat`) must reside strictly in a dedicated `versions/` subfolder. Retain strictly the 2 latest versions (`vXXX` and `vYYY`), purging older obsolete versions.
-* **Mandatory Companion ZIP Archive for EVERY Version:**
-  Because GitHub Web UI right-click ("Save link as...") downloads the HTML preview page instead of the script, strips CRLF line endings, or triggers browser `.txt` extension renaming and Windows SmartScreen blocks, **EVERY versioned `.cmd` file in `versions/` (`<AppName>_vXXX.cmd`) MUST have a corresponding companion ZIP archive (`<AppName>_vXXX.zip`)** containing that exact script in pristine Windows CRLF (`\r\n`) encoding.
-* **Mandatory ZIP Download Link in `README.md`:** The root `README.md` of every CMD project must explicitly document:
-  1. Safe ZIP download link: ```Download ZIP archive vXXX` (`versions/<AppName>_vXXX.zip`)`` as the primary safe download method to avoid HTML corruption.
-  2. 1-click PowerShell launcher: `powershell -ep bypass -c "iwr -useb <url> -OutFile <file>; .\<file>"`.
-
-### 2️⃣1️⃣ RULE 21: RUSSIAN SERVERS (RU-109, CLOUDCORE-191) & DOMAINS .RU: STRICT GREY-CLOUD, ECH-OFF & 301 INTEGRITY
-* **Categorical Ban on Cloudflare Proxy (Strict Grey Cloud DNS-Only):**
-  All domains hosted on Russian servers (`RU-109` `212.109.223.109`, `CloudCore-191` `31.59.126.191`) and Russian client sites must operate **EXCLUSIVELY in Grey Cloud mode (`proxied: false`)**. Categorically forbidden to enable the Orange Cloud (Cloudflare CDN Proxy) on Russian nodes — Roskomnadzor (RKN / TSPU) actively throttles and blocks Cloudflare Anycast IP ranges inside the Russian Federation, causing immediate total site outages for Russian visitors.
-* **Mandatory ECH (Encrypted Client Hello) Disabling via Cloudflare API:**
-  For ALL zones on Russian servers (and specifically `prodvig-saita.ru`), Cloudflare's Encrypted Client Hello setting MUST be explicitly disabled (`PATCH /settings/ech` ➔ `{"value": "off"}`). In Russia, TSPU hardware immediately terminates (TCP RST / packet drop) any TLS handshake presenting ECH extensions or DNS Type 65 HTTPS RR parameters.
-* **No Blanket Cloudflare Rollouts (Zero Blind Propagation to RU Nodes):**
-  Never apply global account-wide Cloudflare scripts (Always Use HTTPS, WAF rules, Bot Fight Mode, Browser Integrity Check) to Russian zones. Zones for RU-109 must keep: `browser_check: "off"`, `security_level: "essentially_off"`, `ech: "off"`.
-* **Nginx HTTP-to-HTTPS Redirect Integrity & `$request_uri` Mandate:**
-  On server RU-109, any port 80 redirect to HTTPS MUST include `$request_uri` (e.g. `return 301 https://$host$request_uri;` or `return 301 https://prodvig-saita.ru$request_uri;`). Categorically forbidden to omit `$request_uri` (e.g. `return 301 https://prodvig-saita.ru;`), which strips paths (`/test`, `/vpn/`, `/server-set/`) and permanently poisons the 301 redirect cache in mobile iOS Safari / Chrome.
-* **Direct 1-Step Redirection for Script & Utility Endpoints:**
-  Dedicated test or utility endpoints (`/test/`, `/vpn/`, `/server-set/`, `/ip/`) must have explicit location blocks on both port 80 and port 443 with direct one-step routing to the canonical trailing slash (`return 301 https://prodvig-saita.ru/test/;`), preventing double redirects and broken relative AJAX requests (`ping.php`, `send_report.php`).
