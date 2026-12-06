@@ -210,3 +210,7 @@
 * **Автоматическое наименование (без участия пользователя):** Любая ИИ-модель / агент обязан(а) автоматически формировать и поддерживать краткую тему чата строго с префиксом `[ИмяПроекта] - `, чтобы Владимиру никогда не требовалось переименовывать темы вручную.
 
 
+
+### 1️⃣1️⃣ MANDATORY DISABLE OF GOOGLE PHONE NUMBER VERIFICATION (ALL ANDROID DEVICES)
+* On **ABSOLUTELY ALL Android devices** (smartphones, tablets, Android TV with GMS), Google's automatic phone number polling/verification (`com.google.android.gms.constellation`, *Google Phone Verification*) MUST be disabled so Google does not silently poll the carrier/SIM ID in the background.
+* If ADB cannot toggle `ConstellationSettingsActivity` directly (non-exported activity on unrooted devices), immediately direct the user to **Settings → Google → All services → Phone number verification** (and `https://myaccount.google.com/phone`) to switch it OFF. Do not break GMS/banking apps by blindly stripping `READ_PHONE_STATE` from `com.google.android.gms`.
