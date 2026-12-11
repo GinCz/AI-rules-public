@@ -150,7 +150,7 @@
 * **Zero Passive Preloading:** Categorically forbidden to eagerly read or ingest `SKILL.md` files at chat start when the task does not require that domain.
 
 ### 4️⃣ AUTONOMOUS MULTI-SERVER ACCESS VIA SECRET_PRIVAT
-* All SSH keys, passwords, ports, and tokens for `Oracle-1` (`130.61.212.1`), `Oracle-49` (`92.5.111.49`), `DE-222` (`152.53.182.222`), `RU-109` (`212.109.223.109`), `AWS-67` (`52.57.7.67`), and VPN nodes reside in `D:\AI\GitHub\Secret_Privat\`.
+* All SSH keys, passwords, ports, and tokens for `Oracle-1` (`130.61.212.1`), `Oracle-49` (`92.5.111.49`), `DE-222` (`152.53.182.222`), `RU-109` (`212.109.223.109`), `AWS-32` (`18.159.50.32`, Windows, RDP 3389), and VPN nodes reside in `D:\AI\GitHub\Secret_Privat\`.
 * Retrieve credentials and establish connections autonomously from Secret_Privat. Prompt Vladimir only if the required access data is genuinely missing from local repositories.
 
 ### 5️⃣ WINDOWS APPS, PE METADATA & MEGA DESKTOP DELIVERY
