@@ -63,9 +63,9 @@
 
 ### 🔟 RULE 10: COMPACT UNIFIED AUDIT STAMP & REAL TOKEN ACCOUNTABILITY
 * Every final response MUST conclude with exactly ONE compact single-line status footer using pipe separators:
-  `<Emoji> Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk in + ~YY out | Session: ~ZZk`
+  `<Emoji> Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk (in) + ~YYk (out) / Session: ~ZZk`
 * **Status Emojis:** `✅` (Success) | `⚠️` (Action Required) | `❗` (Error) | `⏳` (In Progress) | `ℹ️` (Info)
-* The stamp must reflect REAL input tokens processed (including prompt rules, history, and tool roundtrips), without redundant parentheses. Keep strictly on ONE line.
+* The stamp must use `~` (no `+/-`), reflect REAL input/output tokens for this specific response (`~XXk (in) + ~YYk (out)`), and show the cumulative total tokens across the ENTIRE chat session after `/` (`Session: ~ZZk` = sum of all turns `in + out` from message 1). Keep strictly on ONE line.
 
 ### 1️⃣1️⃣ RULE 11: SAFE "1-CLICK" FALLBACK EXECUTION
 * If an action requires physical GUI interaction or external MFA, provide a single complete copy-pasteable script starting with `cls` (Windows) or `clear` (Linux), specifying runtime environment and target host.

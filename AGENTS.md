@@ -1,4 +1,4 @@
-﻿# 🤖 Master AI Rules & Routing Manifest (`rules.ai` / `AGENTS.md` / `GEMINI.md` / `RULES.md`)
+# 🤖 Master AI Rules & Routing Manifest (`rules.ai` / `AGENTS.md` / `GEMINI.md` / `RULES.md`)
 > **Единый свод главных правил общения, экономии токенов, максимальной автономности и инфраструктуры для Antigravity Home и всех систем ИИ**
 > 
 > *Репозиторий:* [Secret_Privat ↗](https://github.com/GinCz/Secret_Privat) | *Владелец:* Владимир Буланцев (GinCz) | *Версия:* v2026-10-14
@@ -76,11 +76,11 @@
 
 ### 8️⃣ ПРАВИЛО №8: ОБЯЗАТЕЛЬНЫЙ ОДНОСТРОЧНЫЙ СТАТУС-ТАЙМСТЕМП (Single-Line Status Footer)
 * В самом конце каждого сообщения в одну строку стандартным шрифтом на английском языке выводить статус с точным временем, длительностью, токенами и визуальными индикаторами:
-  - **Успешно выполнено:** `✅ Done: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
-  - **Требуется действие пользователя:** `⚠️ Action Required: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
-  - **Критическая ошибка / внимание:** `❗ Error: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
-  - **Процесс в ожидании / фоновая задача:** `⏳ In Progress: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
-  - **Чисто информационный / справочный:** `ℹ️ Info: Time: HH:MM:SS - HH:MM:SS | Total: HH:MM:SS | Tokens: ~XXXX ✅/⚠️/🔴 / Session: ~YYYY ✅/⚠️/🔴`
+  - **Успешно выполнено:** `✅ Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk (in) + ~YYk (out) / Session: ~ZZk`
+  - **Требуется действие пользователя:** `⚠️ Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk (in) + ~YYk (out) / Session: ~ZZk`
+  - **Критическая ошибка / внимание:** `❗ Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk (in) + ~YYk (out) / Session: ~ZZk`
+  - **Процесс в ожидании / фоновая задача:** `⏳ Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk (in) + ~YYk (out) / Session: ~ZZk`
+  - **Чисто информационный / справочный:** `ℹ️ Time: HH:MM:SS - HH:MM:SS | Total: 00:00:SS | Tokens: ~XXk (in) + ~YYk (out) / Session: ~ZZk`
 * **Визуальные индикаторы и шкала расхода токенов:**
   - **Запрет Unicode 12:** Запрещено использовать символы Unicode 12 (`🟢` и `🟡`), так как на Windows они могут отображаться как пустые прямоугольники. Использовать строго универсальные символы:
     - Зелёный уровень (норма): `✅`
