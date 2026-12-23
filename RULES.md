@@ -80,7 +80,7 @@
 ### 1️⃣4️⃣ RULE 14: CLEAN TEXT FORMAT FOR MESSENGERS & STRICT PLAIN TEXT / RAW MODE
 * **Mobile & Messenger Clean Layout:** Keep responses clean and legible across mobile apps and messengers without broken layout artifacts.
 * **Strict Plain Text / Raw Mode Standard ("plain text" / "raw" / "text mode"):**
-  - Whenever Vladimir asks for an answer, text, or file in "plain text", "text mode", or "raw":
+  - Whenever writing text meant to be copied/sent to **any chat, messenger (Telegram, WhatsApp, Viber, SMS), email, or social post**, OR whenever Vladimir asks for an answer, text, or file in "plain text", "text mode", or "raw":
     1. **Categorical Ban on Rich Formatting & Markdown:** Absolutely NO Markdown headers (`#`, `##`, `###`), NO bold (`**text**`), NO italics (`*text*`), NO underline, strike-through, or HTML tags.
     2. **Categorical Ban on Word-like Bullets:** Absolutely NO dots (`•`), asterisks (`*`), pluses (`+`), or indentation that renders as rich bullet points.
     3. **Minus for Lists / Enumeration:** Any list, enumeration, or itemization MUST strictly use a simple minus sign with a space:
